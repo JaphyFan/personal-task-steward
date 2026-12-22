@@ -1,6 +1,6 @@
 # 在 Dots 中使用个人任务管家
 
-[返回首页](../README.md) · [安装项目](install.md) · [独立指令模板](../dots/INSTRUCTIONS.md)
+**简体中文** · [English](dots.en.md) · [返回首页](../README.md) · [安装项目](install.md) · [独立指令模板](../dots/INSTRUCTIONS.md)
 
 让 Dot 在存放这份项目的设备上处理任务。对话规划只需读取文件。写入 Notion 需要该执行环境能使用[连接器](notion.md)，操作 Apple 提醒事项要选择[配置好桥接的 Mac](macos.md)。
 

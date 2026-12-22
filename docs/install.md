@@ -1,6 +1,6 @@
 # 安装与首次使用
 
-[返回首页](../README.md) · [Dots](dots.md) · [Notion](notion.md) · [Mac 提醒](macos.md)
+**简体中文** · [English](install.en.md) · [返回首页](../README.md) · [Dots](dots.md) · [Notion](notion.md) · [Mac 提醒](macos.md)
 
 先决定需要哪些功能。每一行只列这一步新增的准备工作。
 

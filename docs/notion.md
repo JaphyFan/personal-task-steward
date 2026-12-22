@@ -1,6 +1,6 @@
 # 从零搭建 Notion 任务库
 
-[返回首页](../README.md) · [安装项目](install.md) · [Mac 提醒](macos.md)
+**简体中文** · [English](notion.en.md) · [返回首页](../README.md) · [安装项目](install.md) · [Mac 提醒](macos.md)
 
 在 Notion 创建 `Tasks` 数据库，设置字段和 `New task` 模板，再将数据库绑定到管家。已有任务库可以直接从[核对字段](#配置任务字段)开始。只用 Notion 可以跳过 Mac 配置。
 

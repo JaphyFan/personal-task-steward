@@ -1,6 +1,6 @@
 # 在 Mac 上配置 Apple 提醒事项
 
-[返回首页](../README.md) · [绑定 Notion](notion.md) · [首次同步](sync.md) · [排查与恢复](troubleshooting.md)
+**简体中文** · [English](macos.en.md) · [返回首页](../README.md) · [绑定 Notion](notion.md) · [首次同步](sync.md) · [排查与恢复](troubleshooting.md)
 
 先在 [Notion](notion.md#记录第一条任务) 创建一条普通的活动任务，在 Mac 的“提醒事项”中准备一份自己能写入的清单。首次建议用专用清单，不含敏感内容。以下步骤适用于**新安装**。正在使用的桥接请先[备份并核对原登记库](troubleshooting.md#备份与换机)。
 
@@ -13,6 +13,8 @@
 | [EventKit 桥接应用](../tools/notion-apple-bridge/eventkit.swift) | 在指定账户和清单中创建、更新、读回事项。处理标题、备注、截止、提醒时间、优先级、完成状态和原生 URL | 保存周五截止和周四提醒，返回 Apple 事项 ID |
 | [快捷指令](../tools/notion-apple-bridge/build_shortcuts.py) | 核对提醒事项界面可见的 URL，按需补写链接、标签和[图片](../skills/notion-apple-reminders/references/workflow.md#图片输入)，读取父子关系 | 确认同一事项的可见链接指向原报名页。即使没有标签和图片也会核对 |
 | [Python 同步脚本](../skills/notion-apple-reminders/scripts/run.py) | 比较两端内容，依次调用上述组件，在 SQLite 中保存配对与回执 | 以后改期时沿用原 Apple 事项，避免重复创建 |
+
+同步后还可以在 [Apple 日历中查看和完成有日期的提醒事项](sync.md#同步到-apple-日历)。
 
 ## 准备环境
 
