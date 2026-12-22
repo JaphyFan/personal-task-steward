@@ -1,0 +1,15 @@
+interface:
+  display_name: "Notion Work Intake"
+  short_description: "Create and update verified Notion Tasks and Projects"
+  default_prompt: "Use $notion-work-intake to record this Task or Project in my Notion workspace."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "notion"
+      description: "Read/write Notion connector for verified Task and Project operations"
+      transport: "streamable_http"
+      url: "https://mcp.notion.com/mcp"
+
+policy:
+  allow_implicit_invocation: true

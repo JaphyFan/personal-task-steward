@@ -1,0 +1,26 @@
+# Only publish source files and empty configuration templates.
+.local-runtime/
+.local-secrets/
+*.local.*
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.shortcut
+*.app/
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.xcuserstate
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.vscode/
+.idea/
+*.zip

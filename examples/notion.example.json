@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "database_url": "",
+    "source_ds": ""
+  },
+  "projects": {
+    "database_url": "",
+    "source_ds": ""
+  }
+}

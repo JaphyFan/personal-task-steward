@@ -1,0 +1,19 @@
+{
+  "provider": "eventkit",
+  "managed_only": true,
+  "source_ds": "",
+  "source_ids": [],
+  "project_id": null,
+  "account_id": "",
+  "list_id": "",
+  "timezone": "system",
+  "title_property": "Task name",
+  "active_statuses": [
+    "Not Started",
+    "In Progress"
+  ],
+  "done_status": "Done",
+  "archived_status": "Archived",
+  "completion_timestamp_policy": "preserve",
+  "sync_mode": "notion_only"
+}
